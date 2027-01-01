@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Da Giampiero · Da Giampiero</title><link rel="icon" href="icon.svg">
+<style>body{margin:0;background:#f8f7f4;color:#263d35;font:16px/1.65 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:32px 20px 48px}
+header{font:600 24px Georgia,serif;color:#24594a}h1{font:600 30px/1.25 Georgia,serif}h3{margin-top:30px}a{color:#24594a}footer{margin-top:40px;border-top:1px solid #ddd;padding-top:16px;font-size:14px}</style>
+</head><body><main><header>da giampiero</header><h1>Da Giampiero</h1>
+<div id="message"><p>L’app per prenotare il tuo appuntamento nel salone Da Giampiero.</p></div>
+<script>(function(){var h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search);
+if(location.hash||location.search)history.replaceState(null,"",location.pathname);var t,p;
+if(h.get("error")||q.get("error")){t="Link non valido o scaduto";p="Prova ad accedere dall’app: se l’email è già confermata entrerai normalmente. Altrimenti contatta il salone."}
+else if(h.get("access_token")||q.get("code")){t="Email confermata";p="Puoi chiudere questa pagina, tornare nell’app e accedere con la tua email e password."}
+if(t){document.querySelector("h1").textContent=t;document.querySelector("#message p").textContent=p}})()</script>
+<footer><a href="privacy.html">Privacy</a> · <a href="elimina-account.html">Elimina account</a><br>Vaina Giampiero, impresa individuale · P. IVA 05381590651</footer></main></body></html>
